@@ -9,5 +9,5 @@ self.PM_CONFIG = {
     appId: "1:878961379851:web:4258a4453b4a1806c6550e"
   },
   // Clé « Web Push » pour les rappels (Paramètres du projet → Cloud Messaging → Certificats Web Push).
-  vapidKey: ""
+  vapidKey: "BJghQnx_WvN9GxxjtauIG9aiZNqj9xm9ncB-wPzlIfRGUL0FR5R_MIVf9rlnXwFJ8Zuv5byq1h8Sd2UKkdlEIqE"
 };
