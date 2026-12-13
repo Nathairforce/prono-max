@@ -1,15 +1,13 @@
 // Configuration publique de Firebase (ce n'est pas un secret : elle est visible par tous les navigateurs).
-// Remplace les "A_REMPLIR" par les valeurs de ton projet (Console Firebase → Paramètres du projet → Tes applications).
 self.PM_CONFIG = {
   firebase: {
-    apiKey: "A_REMPLIR",
-    authDomain: "A_REMPLIR.firebaseapp.com",
-    projectId: "A_REMPLIR",
-    storageBucket: "A_REMPLIR.appspot.com",
-    messagingSenderId: "A_REMPLIR",
-    appId: "A_REMPLIR"
+    apiKey: "AIzaSyAePnHvyohYzmg0ZIHTZX76ExQtmHs7pWQ",
+    authDomain: "prono-max.firebaseapp.com",
+    projectId: "prono-max",
+    storageBucket: "prono-max.firebasestorage.app",
+    messagingSenderId: "878961379851",
+    appId: "1:878961379851:web:4258a4453b4a1806c6550e"
   },
-  // Clé « Web Push » (Console Firebase → Paramètres du projet → Cloud Messaging → Certificats Web Push).
+  // Clé « Web Push » pour les rappels (Paramètres du projet → Cloud Messaging → Certificats Web Push).
   vapidKey: ""
 };
-if (self.PM_CONFIG.firebase.apiKey === "A_REMPLIR") self.PM_CONFIG.firebase.apiKey = "";
