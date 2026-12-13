@@ -1,0 +1,30 @@
+name: Synchro des matchs
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  push:
+    paths: ['data/**', 'sync/**']
+  workflow_dispatch: {}
+concurrency:
+  group: sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: sync/package-lock.json
+      - run: npm install --no-audit --no-fund
+        working-directory: sync
+      - run: node run.mjs
+        working-directory: sync
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          ADMIN_EMAIL: ${{ secrets.ADMIN_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
