@@ -1,0 +1,4918 @@
+{
+ "_doc": "Données ajoutées par la tâche Claude (Europa League, Conference League, buteurs, forme). La synchro GitHub les applique dès que ce fichier change.",
+ "matches": [
+  {
+   "id": "lc-j6-ajax-getafe",
+   "league": "LC",
+   "md": "J6",
+   "home": "Ajax",
+   "away": "Getafe",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWWWL",
+   "fa": "WLLDL"
+  },
+  {
+   "id": "lc-j6-atalanta-mjallby",
+   "league": "LC",
+   "md": "J6",
+   "home": "Atalanta",
+   "away": "Mjällby",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWDWD",
+   "fa": "WDWLL"
+  },
+  {
+   "id": "lc-j6-inter-club-d-escaldes-aarhus",
+   "league": "LC",
+   "md": "J6",
+   "home": "Inter Club d'Escaldes",
+   "away": "Aarhus",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLLWL",
+   "fa": "LDDWW"
+  },
+  {
+   "id": "lc-j6-universitatea-craiova-copenhague",
+   "league": "LC",
+   "md": "J6",
+   "home": "Universitatea Craiova",
+   "away": "Copenhague",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "DWWLW",
+   "fa": "WDWLD"
+  },
+  {
+   "id": "lc-j6-cska-sofia-thoune",
+   "league": "LC",
+   "md": "J6",
+   "home": "CSKA Sofia",
+   "away": "Thoune",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LDLLW",
+   "fa": "LLWLL"
+  },
+  {
+   "id": "lc-j6-etoile-rouge-de-belgrade-trabzonspor",
+   "league": "LC",
+   "md": "J6",
+   "home": "Étoile rouge de Belgrade",
+   "away": "Trabzonspor",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LDWDW",
+   "fa": "WWLWW"
+  },
+  {
+   "id": "lc-j6-midtjylland-hajduk-split",
+   "league": "LC",
+   "md": "J6",
+   "home": "Midtjylland",
+   "away": "Hajduk Split",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "DLLWW",
+   "fa": "WWLLL"
+  },
+  {
+   "id": "lc-j6-nordsjlland-kups-kuopio",
+   "league": "LC",
+   "md": "J6",
+   "home": "Nordsjælland",
+   "away": "KuPS Kuopio",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "DDLWW",
+   "fa": "LLDLL"
+  },
+  {
+   "id": "lc-j6-twente-kairat-almaty",
+   "league": "LC",
+   "md": "J6",
+   "home": "Twente",
+   "away": "Kairat Almaty",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WWWLL",
+   "fa": "DLDWL"
+  },
+  {
+   "id": "lc-j6-jablonec-iberia-1999",
+   "league": "LC",
+   "md": "J6",
+   "home": "Jablonec",
+   "away": "Iberia 1999",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LDDWL",
+   "fa": "LDLWL"
+  },
+  {
+   "id": "lc-j6-borac-banja-luka-riga",
+   "league": "LC",
+   "md": "J6",
+   "home": "Borac Banja Luka",
+   "away": "Riga",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWLLL",
+   "fa": "DDDLL"
+  },
+  {
+   "id": "lc-j6-la-gantoise-brann",
+   "league": "LC",
+   "md": "J6",
+   "home": "La Gantoise",
+   "away": "Brann",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WLDDW",
+   "fa": "WWDLW"
+  },
+  {
+   "id": "lc-j6-kauno-zalgiris-fribourg",
+   "league": "LC",
+   "md": "J6",
+   "home": "Kauno Žalgiris",
+   "away": "Fribourg",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLLWL",
+   "fa": "WWWDD"
+  },
+  {
+   "id": "lc-j6-lugano-saint-trond",
+   "league": "LC",
+   "md": "J6",
+   "home": "Lugano",
+   "away": "Saint-Trond",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WWWLD",
+   "fa": "WWDWW"
+  },
+  {
+   "id": "lc-j6-monaco-lincoln-red-imps",
+   "league": "LC",
+   "md": "J6",
+   "home": "Monaco",
+   "away": "Lincoln Red Imps",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LDDWW",
+   "fa": "LLWLL"
+  },
+  {
+   "id": "lc-j6-pafos-hearts",
+   "league": "LC",
+   "md": "J6",
+   "home": "Pafos",
+   "away": "Hearts",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LDLLW",
+   "fa": "DLLLW"
+  },
+  {
+   "id": "lc-j6-panathinaikos-brighton",
+   "league": "LC",
+   "md": "J6",
+   "home": "Panathinaïkos",
+   "away": "Brighton",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WWWLL",
+   "fa": "WLLDD"
+  },
+  {
+   "id": "lc-j6-braga-egnatia",
+   "league": "LC",
+   "md": "J6",
+   "home": "Braga",
+   "away": "Egnatia",
+   "kickoff": "2026-12-17T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWDWL",
+   "fa": "DDLWW"
+  },
+  {
+   "id": "le-j7-az-alkmaar-dinamo-zagreb",
+   "league": "LE",
+   "md": "J7",
+   "home": "AZ Alkmaar",
+   "away": "Dinamo Zagreb",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WWLWW",
+   "fa": "WLWLL"
+  },
+  {
+   "id": "le-j7-ararat-armenie-celje",
+   "league": "LE",
+   "md": "J7",
+   "home": "Ararat-Arménie",
+   "away": "Celje",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLLLL",
+   "fa": "LDWDD"
+  },
+  {
+   "id": "le-j7-leverkusen-salzbourg",
+   "league": "LE",
+   "md": "J7",
+   "home": "Leverkusen",
+   "away": "Salzbourg",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWWWW",
+   "fa": "LDLWW"
+  },
+  {
+   "id": "le-j7-besiktas-union-saint-gilloise",
+   "league": "LE",
+   "md": "J7",
+   "home": "Beşiktaş",
+   "away": "Union Saint-Gilloise",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WDLWL",
+   "fa": "DWWDD"
+  },
+  {
+   "id": "le-j7-celtic-marseille",
+   "league": "LE",
+   "md": "J7",
+   "home": "Celtic",
+   "away": "Marseille",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLWWW",
+   "fa": "WWLWW"
+  },
+  {
+   "id": "le-j7-crystal-palace-sparta-prague",
+   "league": "LE",
+   "md": "J7",
+   "home": "Crystal Palace",
+   "away": "Sparta Prague",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLLLD",
+   "fa": "DLLLL"
+  },
+  {
+   "id": "le-j7-ferencvaros-juventus",
+   "league": "LE",
+   "md": "J7",
+   "home": "Ferencváros",
+   "away": "Juventus",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WWWDL",
+   "fa": "WDWLW"
+  },
+  {
+   "id": "le-j7-hapoel-beer-sheva-celta-vigo",
+   "league": "LE",
+   "md": "J7",
+   "home": "Hapoel Beer-Sheva",
+   "away": "Celta Vigo",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLLLL",
+   "fa": "LDLLL"
+  },
+  {
+   "id": "le-j7-jagiellonia-lyon",
+   "league": "LE",
+   "md": "J7",
+   "home": "Jagiellonia",
+   "away": "Lyon",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WLLDD",
+   "fa": "WLWLW"
+  },
+  {
+   "id": "le-j7-lech-poznan-torreense",
+   "league": "LE",
+   "md": "J7",
+   "home": "Lech Poznań",
+   "away": "Torreense",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LDLDW",
+   "fa": "LLWLL"
+  },
+  {
+   "id": "le-j7-levski-sofia-milan-ac",
+   "league": "LE",
+   "md": "J7",
+   "home": "Levski Sofia",
+   "away": "Milan AC",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "DWWLD",
+   "fa": "WWWWW"
+  },
+  {
+   "id": "le-j7-lillestrm-bournemouth",
+   "league": "LE",
+   "md": "J7",
+   "home": "Lillestrøm",
+   "away": "Bournemouth",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "DLLDD",
+   "fa": "WWWDL"
+  },
+  {
+   "id": "le-j7-nec-nimegue-benfica",
+   "league": "LE",
+   "md": "J7",
+   "home": "NEC Nimègue",
+   "away": "Benfica",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "DWWWW",
+   "fa": "WWWLW"
+  },
+  {
+   "id": "le-j7-olympiakos-hoffenheim",
+   "league": "LE",
+   "md": "J7",
+   "home": "Olympiakos",
+   "away": "Hoffenheim",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WWDLD",
+   "fa": "LWLLD"
+  },
+  {
+   "id": "le-j7-anderlecht-sunderland",
+   "league": "LE",
+   "md": "J7",
+   "home": "Anderlecht",
+   "away": "Sunderland",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWWWL",
+   "fa": "WDLLW"
+  },
+  {
+   "id": "le-j7-real-sociedad-viktoria-plzen",
+   "league": "LE",
+   "md": "J7",
+   "home": "Real Sociedad",
+   "away": "Viktoria Plzeň",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "WLLLL",
+   "fa": "LLWWW"
+  },
+  {
+   "id": "le-j7-rennes-omonia-nicosie",
+   "league": "LE",
+   "md": "J7",
+   "home": "Rennes",
+   "away": "Omonia Nicosie",
+   "kickoff": "2027-01-21T21:00:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LLDLW",
+   "fa": "WLLLL"
+  },
+  {
+   "id": "le-j7-sturm-graz-ofi-crete",
+   "league": "LE",
+   "md": "J7",
+   "home": "Sturm Graz",
+   "away": "OFI Crète",
+   "kickoff": "2027-01-21T18:45:00+01:00",
+   "hs": null,
+   "as": null,
+   "fh": "LWLLL",
+   "fa": "LLWLL"
+  }
+ ],
+ "info": {
+  "LDC": {
+   "at": "Phase de ligue après la 6e journée (sur 8) · mis à jour le 13/12/2026",
+   "rows": [
+    {
+     "t": "Real Madrid",
+     "pj": 6,
+     "g": 6,
+     "n": 0,
+     "p": 0,
+     "bp": 22,
+     "bc": 10,
+     "pts": 18
+    },
+    {
+     "t": "Barcelone",
+     "pj": 6,
+     "g": 5,
+     "n": 0,
+     "p": 1,
+     "bp": 20,
+     "bc": 8,
+     "pts": 15
+    },
+    {
+     "t": "PSG",
+     "pj": 6,
+     "g": 4,
+     "n": 2,
+     "p": 0,
+     "bp": 23,
+     "bc": 8,
+     "pts": 14
+    },
+    {
+     "t": "Côme",
+     "pj": 6,
+     "g": 4,
+     "n": 1,
+     "p": 1,
+     "bp": 20,
+     "bc": 6,
+     "pts": 13
+    },
+    {
+     "t": "Betis",
+     "pj": 6,
+     "g": 4,
+     "n": 1,
+     "p": 1,
+     "bp": 10,
+     "bc": 6,
+     "pts": 13
+    },
+    {
+     "t": "Dortmund",
+     "pj": 6,
+     "g": 4,
+     "n": 1,
+     "p": 1,
+     "bp": 10,
+     "bc": 7,
+     "pts": 13
+    },
+    {
+     "t": "Liverpool",
+     "pj": 6,
+     "g": 4,
+     "n": 0,
+     "p": 2,
+     "bp": 18,
+     "bc": 12,
+     "pts": 12
+    },
+    {
+     "t": "Sporting CP",
+     "pj": 6,
+     "g": 3,
+     "n": 2,
+     "p": 1,
+     "bp": 10,
+     "bc": 6,
+     "pts": 11
+    },
+    {
+     "t": "Arsenal",
+     "pj": 6,
+     "g": 3,
+     "n": 2,
+     "p": 1,
+     "bp": 11,
+     "bc": 8,
+     "pts": 11
+    },
+    {
+     "t": "Aston Villa",
+     "pj": 6,
+     "g": 3,
+     "n": 1,
+     "p": 2,
+     "bp": 13,
+     "bc": 8,
+     "pts": 10
+    },
+    {
+     "t": "Manchester City",
+     "pj": 6,
+     "g": 3,
+     "n": 1,
+     "p": 2,
+     "bp": 15,
+     "bc": 11,
+     "pts": 10
+    },
+    {
+     "t": "Galatasaray",
+     "pj": 6,
+     "g": 3,
+     "n": 1,
+     "p": 2,
+     "bp": 12,
+     "bc": 12,
+     "pts": 10
+    },
+    {
+     "t": "Inter",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 11,
+     "bc": 8,
+     "pts": 9
+    },
+    {
+     "t": "Porto",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 9,
+     "bc": 8,
+     "pts": 9
+    },
+    {
+     "t": "Club Bruges",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 12,
+     "bc": 12,
+     "pts": 9
+    },
+    {
+     "t": "Villarreal",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 13,
+     "bc": 16,
+     "pts": 9
+    },
+    {
+     "t": "Fenerbahçe",
+     "pj": 6,
+     "g": 2,
+     "n": 3,
+     "p": 1,
+     "bp": 9,
+     "bc": 13,
+     "pts": 9
+    },
+    {
+     "t": "Bayern Munich",
+     "pj": 6,
+     "g": 2,
+     "n": 2,
+     "p": 2,
+     "bp": 16,
+     "bc": 12,
+     "pts": 8
+    },
+    {
+     "t": "Atlético Madrid",
+     "pj": 6,
+     "g": 2,
+     "n": 2,
+     "p": 2,
+     "bp": 7,
+     "bc": 6,
+     "pts": 8
+    },
+    {
+     "t": "Manchester United",
+     "pj": 6,
+     "g": 2,
+     "n": 2,
+     "p": 2,
+     "bp": 11,
+     "bc": 11,
+     "pts": 8
+    },
+    {
+     "t": "Shakhtar Donetsk",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 7,
+     "bc": 5,
+     "pts": 7
+    },
+    {
+     "t": "LASK",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 12,
+     "bc": 12,
+     "pts": 7
+    },
+    {
+     "t": "Stuttgart",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 7,
+     "bc": 7,
+     "pts": 7
+    },
+    {
+     "t": "Viking",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 12,
+     "bc": 14,
+     "pts": 7
+    },
+    {
+     "t": "Naples",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 10,
+     "bc": 14,
+     "pts": 7
+    },
+    {
+     "t": "RB Leipzig",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 9,
+     "bc": 13,
+     "pts": 7
+    },
+    {
+     "t": "Lille",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 7,
+     "bc": 11,
+     "pts": 7
+    },
+    {
+     "t": "Bodø/Glimt",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 5,
+     "bc": 13,
+     "pts": 7
+    },
+    {
+     "t": "AS Rome",
+     "pj": 6,
+     "g": 1,
+     "n": 3,
+     "p": 2,
+     "bp": 12,
+     "bc": 10,
+     "pts": 6
+    },
+    {
+     "t": "Lens",
+     "pj": 6,
+     "g": 2,
+     "n": 0,
+     "p": 4,
+     "bp": 9,
+     "bc": 19,
+     "pts": 6
+    },
+    {
+     "t": "PSV Eindhoven",
+     "pj": 6,
+     "g": 1,
+     "n": 2,
+     "p": 3,
+     "bp": 5,
+     "bc": 10,
+     "pts": 5
+    },
+    {
+     "t": "Slavia Prague",
+     "pj": 6,
+     "g": 1,
+     "n": 1,
+     "p": 4,
+     "bp": 10,
+     "bc": 13,
+     "pts": 4
+    },
+    {
+     "t": "AEK Athènes",
+     "pj": 6,
+     "g": 1,
+     "n": 1,
+     "p": 4,
+     "bp": 8,
+     "bc": 15,
+     "pts": 4
+    },
+    {
+     "t": "Feyenoord",
+     "pj": 6,
+     "g": 1,
+     "n": 0,
+     "p": 5,
+     "bp": 6,
+     "bc": 15,
+     "pts": 3
+    },
+    {
+     "t": "Sabah",
+     "pj": 6,
+     "g": 1,
+     "n": 0,
+     "p": 5,
+     "bp": 7,
+     "bc": 18,
+     "pts": 3
+    },
+    {
+     "t": "Slovan Bratislava",
+     "pj": 6,
+     "g": 0,
+     "n": 0,
+     "p": 6,
+     "bp": 1,
+     "bc": 22,
+     "pts": 0
+    }
+   ],
+   "cup": true
+  },
+  "LE": {
+   "at": "Phase de ligue après la 6e journée (sur 8) · mis à jour le 13/12/2026",
+   "rows": [
+    {
+     "t": "Juventus",
+     "pj": 6,
+     "g": 5,
+     "n": 1,
+     "p": 0,
+     "bp": 20,
+     "bc": 6,
+     "pts": 16
+    },
+    {
+     "t": "Leverkusen",
+     "pj": 6,
+     "g": 5,
+     "n": 0,
+     "p": 1,
+     "bp": 14,
+     "bc": 1,
+     "pts": 15
+    },
+    {
+     "t": "Benfica",
+     "pj": 6,
+     "g": 5,
+     "n": 0,
+     "p": 1,
+     "bp": 19,
+     "bc": 8,
+     "pts": 15
+    },
+    {
+     "t": "Bournemouth",
+     "pj": 6,
+     "g": 5,
+     "n": 0,
+     "p": 1,
+     "bp": 15,
+     "bc": 6,
+     "pts": 15
+    },
+    {
+     "t": "Ferencváros",
+     "pj": 6,
+     "g": 4,
+     "n": 1,
+     "p": 1,
+     "bp": 12,
+     "bc": 5,
+     "pts": 13
+    },
+    {
+     "t": "NEC Nimègue",
+     "pj": 6,
+     "g": 4,
+     "n": 1,
+     "p": 1,
+     "bp": 14,
+     "bc": 12,
+     "pts": 13
+    },
+    {
+     "t": "Union Saint-Gilloise",
+     "pj": 6,
+     "g": 3,
+     "n": 3,
+     "p": 0,
+     "bp": 14,
+     "bc": 6,
+     "pts": 12
+    },
+    {
+     "t": "AZ Alkmaar",
+     "pj": 6,
+     "g": 4,
+     "n": 0,
+     "p": 2,
+     "bp": 12,
+     "bc": 6,
+     "pts": 12
+    },
+    {
+     "t": "Olympiakos",
+     "pj": 6,
+     "g": 3,
+     "n": 2,
+     "p": 1,
+     "bp": 7,
+     "bc": 6,
+     "pts": 11
+    },
+    {
+     "t": "Hoffenheim",
+     "pj": 6,
+     "g": 3,
+     "n": 1,
+     "p": 2,
+     "bp": 13,
+     "bc": 8,
+     "pts": 10
+    },
+    {
+     "t": "Beşiktaş",
+     "pj": 6,
+     "g": 3,
+     "n": 1,
+     "p": 2,
+     "bp": 13,
+     "bc": 13,
+     "pts": 10
+    },
+    {
+     "t": "Salzbourg",
+     "pj": 6,
+     "g": 3,
+     "n": 1,
+     "p": 2,
+     "bp": 6,
+     "bc": 8,
+     "pts": 10
+    },
+    {
+     "t": "Crystal Palace",
+     "pj": 6,
+     "g": 2,
+     "n": 3,
+     "p": 1,
+     "bp": 13,
+     "bc": 9,
+     "pts": 9
+    },
+    {
+     "t": "Milan AC",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 11,
+     "bc": 9,
+     "pts": 9
+    },
+    {
+     "t": "Anderlecht",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 10,
+     "bc": 8,
+     "pts": 9
+    },
+    {
+     "t": "Viktoria Plzeň",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 10,
+     "bc": 9,
+     "pts": 9
+    },
+    {
+     "t": "Rennes",
+     "pj": 6,
+     "g": 2,
+     "n": 3,
+     "p": 1,
+     "bp": 7,
+     "bc": 7,
+     "pts": 9
+    },
+    {
+     "t": "Lyon",
+     "pj": 6,
+     "g": 2,
+     "n": 3,
+     "p": 1,
+     "bp": 8,
+     "bc": 9,
+     "pts": 9
+    },
+    {
+     "t": "Celtic",
+     "pj": 6,
+     "g": 3,
+     "n": 0,
+     "p": 3,
+     "bp": 11,
+     "bc": 14,
+     "pts": 9
+    },
+    {
+     "t": "Real Sociedad",
+     "pj": 6,
+     "g": 2,
+     "n": 2,
+     "p": 2,
+     "bp": 13,
+     "bc": 8,
+     "pts": 8
+    },
+    {
+     "t": "Levski Sofia",
+     "pj": 6,
+     "g": 2,
+     "n": 2,
+     "p": 2,
+     "bp": 7,
+     "bc": 7,
+     "pts": 8
+    },
+    {
+     "t": "Sunderland",
+     "pj": 6,
+     "g": 2,
+     "n": 2,
+     "p": 2,
+     "bp": 5,
+     "bc": 8,
+     "pts": 8
+    },
+    {
+     "t": "Dinamo Zagreb",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 6,
+     "bc": 8,
+     "pts": 7
+    },
+    {
+     "t": "Marseille",
+     "pj": 6,
+     "g": 2,
+     "n": 1,
+     "p": 3,
+     "bp": 4,
+     "bc": 7,
+     "pts": 7
+    },
+    {
+     "t": "Torreense",
+     "pj": 6,
+     "g": 2,
+     "n": 0,
+     "p": 4,
+     "bp": 10,
+     "bc": 14,
+     "pts": 6
+    },
+    {
+     "t": "Celje",
+     "pj": 6,
+     "g": 1,
+     "n": 3,
+     "p": 2,
+     "bp": 6,
+     "bc": 10,
+     "pts": 6
+    },
+    {
+     "t": "Omonia Nicosie",
+     "pj": 6,
+     "g": 2,
+     "n": 0,
+     "p": 4,
+     "bp": 9,
+     "bc": 14,
+     "pts": 6
+    },
+    {
+     "t": "OFI Crète",
+     "pj": 6,
+     "g": 2,
+     "n": 0,
+     "p": 4,
+     "bp": 7,
+     "bc": 13,
+     "pts": 6
+    },
+    {
+     "t": "Jagiellonia",
+     "pj": 6,
+     "g": 1,
+     "n": 2,
+     "p": 3,
+     "bp": 7,
+     "bc": 10,
+     "pts": 5
+    },
+    {
+     "t": "Lech Poznań",
+     "pj": 6,
+     "g": 1,
+     "n": 2,
+     "p": 3,
+     "bp": 6,
+     "bc": 15,
+     "pts": 5
+    },
+    {
+     "t": "Sparta Prague",
+     "pj": 6,
+     "g": 1,
+     "n": 1,
+     "p": 4,
+     "bp": 8,
+     "bc": 11,
+     "pts": 4
+    },
+    {
+     "t": "Celta Vigo",
+     "pj": 6,
+     "g": 1,
+     "n": 1,
+     "p": 4,
+     "bp": 6,
+     "bc": 9,
+     "pts": 4
+    },
+    {
+     "t": "Sturm Graz",
+     "pj": 6,
+     "g": 1,
+     "n": 1,
+     "p": 4,
+     "bp": 4,
+     "bc": 10,
+     "pts": 4
+    },
+    {
+     "t": "Lillestrøm",
+     "pj": 6,
+     "g": 0,
+     "n": 3,
+     "p": 3,
+     "bp": 5,
+     "bc": 13,
+     "pts": 3
+    },
+    {
+     "t": "Hapoel Beer-Sheva",
+     "pj": 6,
+     "g": 0,
+     "n": 1,
+     "p": 5,
+     "bp": 3,
+     "bc": 15,
+     "pts": 1
+    },
+    {
+     "t": "Ararat-Arménie",
+     "pj": 6,
+     "g": 0,
+     "n": 0,
+     "p": 6,
+     "bp": 6,
+     "bc": 19,
+     "pts": 0
+    }
+   ],
+   "cup": true
+  },
+  "LC": {
+   "at": "Phase de ligue après la 5e journée (sur 6) · mis à jour le 10/12/2026",
+   "rows": [
+    {
+     "t": "Monaco",
+     "pj": 5,
+     "g": 4,
+     "n": 1,
+     "p": 0,
+     "bp": 12,
+     "bc": 5,
+     "pts": 13
+    },
+    {
+     "t": "Saint-Trond",
+     "pj": 5,
+     "g": 4,
+     "n": 1,
+     "p": 0,
+     "bp": 8,
+     "bc": 1,
+     "pts": 13
+    },
+    {
+     "t": "Trabzonspor",
+     "pj": 5,
+     "g": 4,
+     "n": 0,
+     "p": 1,
+     "bp": 10,
+     "bc": 4,
+     "pts": 12
+    },
+    {
+     "t": "Fribourg",
+     "pj": 5,
+     "g": 4,
+     "n": 0,
+     "p": 1,
+     "bp": 8,
+     "bc": 7,
+     "pts": 12
+    },
+    {
+     "t": "Brighton",
+     "pj": 5,
+     "g": 3,
+     "n": 2,
+     "p": 0,
+     "bp": 11,
+     "bc": 2,
+     "pts": 11
+    },
+    {
+     "t": "Atalanta",
+     "pj": 5,
+     "g": 3,
+     "n": 1,
+     "p": 1,
+     "bp": 13,
+     "bc": 7,
+     "pts": 10
+    },
+    {
+     "t": "Lugano",
+     "pj": 5,
+     "g": 3,
+     "n": 1,
+     "p": 1,
+     "bp": 12,
+     "bc": 7,
+     "pts": 10
+    },
+    {
+     "t": "Universitatea Craiova",
+     "pj": 5,
+     "g": 3,
+     "n": 1,
+     "p": 1,
+     "bp": 9,
+     "bc": 6,
+     "pts": 10
+    },
+    {
+     "t": "Brann",
+     "pj": 5,
+     "g": 3,
+     "n": 1,
+     "p": 1,
+     "bp": 9,
+     "bc": 7,
+     "pts": 10
+    },
+    {
+     "t": "Ajax",
+     "pj": 5,
+     "g": 3,
+     "n": 0,
+     "p": 2,
+     "bp": 13,
+     "bc": 5,
+     "pts": 9
+    },
+    {
+     "t": "Panathinaïkos",
+     "pj": 5,
+     "g": 3,
+     "n": 0,
+     "p": 2,
+     "bp": 12,
+     "bc": 8,
+     "pts": 9
+    },
+    {
+     "t": "Twente",
+     "pj": 5,
+     "g": 3,
+     "n": 0,
+     "p": 2,
+     "bp": 9,
+     "bc": 5,
+     "pts": 9
+    },
+    {
+     "t": "Nordsjælland",
+     "pj": 5,
+     "g": 2,
+     "n": 2,
+     "p": 1,
+     "bp": 10,
+     "bc": 7,
+     "pts": 8
+    },
+    {
+     "t": "Aarhus",
+     "pj": 5,
+     "g": 2,
+     "n": 2,
+     "p": 1,
+     "bp": 6,
+     "bc": 3,
+     "pts": 8
+    },
+    {
+     "t": "Copenhague",
+     "pj": 5,
+     "g": 2,
+     "n": 2,
+     "p": 1,
+     "bp": 8,
+     "bc": 6,
+     "pts": 8
+    },
+    {
+     "t": "Étoile rouge de Belgrade",
+     "pj": 5,
+     "g": 2,
+     "n": 2,
+     "p": 1,
+     "bp": 8,
+     "bc": 7,
+     "pts": 8
+    },
+    {
+     "t": "Egnatia",
+     "pj": 5,
+     "g": 2,
+     "n": 2,
+     "p": 1,
+     "bp": 7,
+     "bc": 6,
+     "pts": 8
+    },
+    {
+     "t": "La Gantoise",
+     "pj": 5,
+     "g": 2,
+     "n": 2,
+     "p": 1,
+     "bp": 5,
+     "bc": 5,
+     "pts": 8
+    },
+    {
+     "t": "Braga",
+     "pj": 5,
+     "g": 2,
+     "n": 1,
+     "p": 2,
+     "bp": 6,
+     "bc": 4,
+     "pts": 7
+    },
+    {
+     "t": "Mjällby",
+     "pj": 5,
+     "g": 2,
+     "n": 1,
+     "p": 2,
+     "bp": 5,
+     "bc": 3,
+     "pts": 7
+    },
+    {
+     "t": "Midtjylland",
+     "pj": 5,
+     "g": 2,
+     "n": 1,
+     "p": 2,
+     "bp": 8,
+     "bc": 8,
+     "pts": 7
+    },
+    {
+     "t": "Hajduk Split",
+     "pj": 5,
+     "g": 2,
+     "n": 0,
+     "p": 3,
+     "bp": 3,
+     "bc": 8,
+     "pts": 6
+    },
+    {
+     "t": "Jablonec",
+     "pj": 5,
+     "g": 1,
+     "n": 2,
+     "p": 2,
+     "bp": 5,
+     "bc": 6,
+     "pts": 5
+    },
+    {
+     "t": "Kairat Almaty",
+     "pj": 5,
+     "g": 1,
+     "n": 2,
+     "p": 2,
+     "bp": 4,
+     "bc": 10,
+     "pts": 5
+    },
+    {
+     "t": "Getafe",
+     "pj": 5,
+     "g": 1,
+     "n": 1,
+     "p": 3,
+     "bp": 7,
+     "bc": 9,
+     "pts": 4
+    },
+    {
+     "t": "CSKA Sofia",
+     "pj": 5,
+     "g": 1,
+     "n": 1,
+     "p": 3,
+     "bp": 6,
+     "bc": 8,
+     "pts": 4
+    },
+    {
+     "t": "Iberia 1999",
+     "pj": 5,
+     "g": 1,
+     "n": 1,
+     "p": 3,
+     "bp": 3,
+     "bc": 6,
+     "pts": 4
+    },
+    {
+     "t": "Hearts",
+     "pj": 5,
+     "g": 1,
+     "n": 1,
+     "p": 3,
+     "bp": 5,
+     "bc": 9,
+     "pts": 4
+    },
+    {
+     "t": "Pafos",
+     "pj": 5,
+     "g": 1,
+     "n": 1,
+     "p": 3,
+     "bp": 4,
+     "bc": 9,
+     "pts": 4
+    },
+    {
+     "t": "Borac Banja Luka",
+     "pj": 5,
+     "g": 1,
+     "n": 0,
+     "p": 4,
+     "bp": 5,
+     "bc": 8,
+     "pts": 3
+    },
+    {
+     "t": "Thoune",
+     "pj": 5,
+     "g": 1,
+     "n": 0,
+     "p": 4,
+     "bp": 5,
+     "bc": 10,
+     "pts": 3
+    },
+    {
+     "t": "Inter Club d'Escaldes",
+     "pj": 5,
+     "g": 1,
+     "n": 0,
+     "p": 4,
+     "bp": 5,
+     "bc": 11,
+     "pts": 3
+    },
+    {
+     "t": "Riga",
+     "pj": 5,
+     "g": 0,
+     "n": 3,
+     "p": 2,
+     "bp": 4,
+     "bc": 11,
+     "pts": 3
+    },
+    {
+     "t": "Lincoln Red Imps",
+     "pj": 5,
+     "g": 1,
+     "n": 0,
+     "p": 4,
+     "bp": 4,
+     "bc": 12,
+     "pts": 3
+    },
+    {
+     "t": "Kauno Žalgiris",
+     "pj": 5,
+     "g": 1,
+     "n": 0,
+     "p": 4,
+     "bp": 4,
+     "bc": 14,
+     "pts": 3
+    },
+    {
+     "t": "KuPS Kuopio",
+     "pj": 5,
+     "g": 0,
+     "n": 1,
+     "p": 4,
+     "bp": 2,
+     "bc": 11,
+     "pts": 1
+    }
+   ],
+   "cup": true
+  },
+  "PL": {
+   "at": "Classement au 12/12/2026 (avant les matchs du dimanche). Source : footballwebpages.co.uk",
+   "scat": "Buteurs au 7/12/2026 environ. Source : NBC Sports",
+   "rows": [
+    {
+     "t": "Arsenal",
+     "pj": 14,
+     "g": 9,
+     "n": 4,
+     "p": 1,
+     "bp": 21,
+     "bc": 11,
+     "pts": 31
+    },
+    {
+     "t": "Manchester City",
+     "pj": 15,
+     "g": 8,
+     "n": 4,
+     "p": 3,
+     "bp": 30,
+     "bc": 20,
+     "pts": 28
+    },
+    {
+     "t": "Liverpool",
+     "pj": 15,
+     "g": 7,
+     "n": 5,
+     "p": 3,
+     "bp": 21,
+     "bc": 15,
+     "pts": 26
+    },
+    {
+     "t": "Brentford",
+     "pj": 15,
+     "g": 6,
+     "n": 7,
+     "p": 2,
+     "bp": 28,
+     "bc": 13,
+     "pts": 25
+    },
+    {
+     "t": "Brighton",
+     "pj": 14,
+     "g": 7,
+     "n": 3,
+     "p": 4,
+     "bp": 26,
+     "bc": 10,
+     "pts": 24
+    },
+    {
+     "t": "Leeds",
+     "pj": 15,
+     "g": 6,
+     "n": 6,
+     "p": 3,
+     "bp": 19,
+     "bc": 12,
+     "pts": 24
+    },
+    {
+     "t": "Chelsea",
+     "pj": 15,
+     "g": 7,
+     "n": 2,
+     "p": 6,
+     "bp": 30,
+     "bc": 27,
+     "pts": 23
+    },
+    {
+     "t": "Bournemouth",
+     "pj": 14,
+     "g": 6,
+     "n": 4,
+     "p": 4,
+     "bp": 20,
+     "bc": 17,
+     "pts": 22
+    },
+    {
+     "t": "Newcastle",
+     "pj": 15,
+     "g": 6,
+     "n": 4,
+     "p": 5,
+     "bp": 21,
+     "bc": 20,
+     "pts": 22
+    },
+    {
+     "t": "Hull City",
+     "pj": 14,
+     "g": 5,
+     "n": 6,
+     "p": 3,
+     "bp": 19,
+     "bc": 14,
+     "pts": 21
+    },
+    {
+     "t": "Tottenham",
+     "pj": 14,
+     "g": 5,
+     "n": 5,
+     "p": 4,
+     "bp": 16,
+     "bc": 13,
+     "pts": 20
+    },
+    {
+     "t": "Aston Villa",
+     "pj": 14,
+     "g": 4,
+     "n": 7,
+     "p": 3,
+     "bp": 21,
+     "bc": 23,
+     "pts": 19
+    },
+    {
+     "t": "Everton",
+     "pj": 14,
+     "g": 4,
+     "n": 6,
+     "p": 4,
+     "bp": 16,
+     "bc": 19,
+     "pts": 18
+    },
+    {
+     "t": "Coventry",
+     "pj": 14,
+     "g": 5,
+     "n": 0,
+     "p": 9,
+     "bp": 16,
+     "bc": 27,
+     "pts": 15
+    },
+    {
+     "t": "Nottingham Forest",
+     "pj": 14,
+     "g": 3,
+     "n": 5,
+     "p": 6,
+     "bp": 13,
+     "bc": 18,
+     "pts": 14
+    },
+    {
+     "t": "Fulham",
+     "pj": 15,
+     "g": 2,
+     "n": 7,
+     "p": 6,
+     "bp": 15,
+     "bc": 20,
+     "pts": 13
+    },
+    {
+     "t": "Sunderland",
+     "pj": 14,
+     "g": 3,
+     "n": 3,
+     "p": 8,
+     "bp": 10,
+     "bc": 21,
+     "pts": 12
+    },
+    {
+     "t": "Ipswich",
+     "pj": 15,
+     "g": 3,
+     "n": 3,
+     "p": 9,
+     "bp": 18,
+     "bc": 31,
+     "pts": 12
+    },
+    {
+     "t": "Manchester United",
+     "pj": 14,
+     "g": 2,
+     "n": 5,
+     "p": 7,
+     "bp": 18,
+     "bc": 30,
+     "pts": 11
+    },
+    {
+     "t": "Crystal Palace",
+     "pj": 14,
+     "g": 2,
+     "n": 2,
+     "p": 10,
+     "bp": 18,
+     "bc": 35,
+     "pts": 8
+    }
+   ],
+   "sc": [
+    {
+     "p": "Erling Haaland",
+     "t": "Manchester City",
+     "b": 12
+    },
+    {
+     "p": "Dominic Calvert-Lewin",
+     "t": "Leeds",
+     "b": 8
+    },
+    {
+     "p": "Alexander Isak",
+     "t": "Liverpool",
+     "b": 7
+    },
+    {
+     "p": "Thierno Barry",
+     "t": "Everton",
+     "b": 7
+    },
+    {
+     "p": "Nicolas Jackson",
+     "t": "Aston Villa",
+     "b": 6
+    },
+    {
+     "p": "Marcus Tavernier",
+     "t": "Bournemouth",
+     "b": 6
+    },
+    {
+     "p": "Oliver McBurnie",
+     "t": "Hull City",
+     "b": 6
+    },
+    {
+     "p": "Harvey Barnes",
+     "t": "Newcastle",
+     "b": 6
+    }
+   ]
+  },
+  "LL": {
+   "at": "Classement au 13/12/2026 à 13h30. Source : footballwebpages.co.uk",
+   "scat": "Buteurs au 6/12/2026 environ. Source : Eurosport",
+   "rows": [
+    {
+     "t": "Barcelone",
+     "pj": 17,
+     "g": 16,
+     "n": 0,
+     "p": 1,
+     "bp": 68,
+     "bc": 18,
+     "pts": 48
+    },
+    {
+     "t": "Real Madrid",
+     "pj": 16,
+     "g": 12,
+     "n": 1,
+     "p": 3,
+     "bp": 39,
+     "bc": 14,
+     "pts": 37
+    },
+    {
+     "t": "Atlético Madrid",
+     "pj": 17,
+     "g": 11,
+     "n": 2,
+     "p": 4,
+     "bp": 36,
+     "bc": 21,
+     "pts": 35
+    },
+    {
+     "t": "Betis",
+     "pj": 16,
+     "g": 9,
+     "n": 4,
+     "p": 3,
+     "bp": 28,
+     "bc": 23,
+     "pts": 31
+    },
+    {
+     "t": "Séville",
+     "pj": 16,
+     "g": 7,
+     "n": 5,
+     "p": 4,
+     "bp": 28,
+     "bc": 23,
+     "pts": 26
+    },
+    {
+     "t": "Villarreal",
+     "pj": 16,
+     "g": 7,
+     "n": 3,
+     "p": 6,
+     "bp": 26,
+     "bc": 20,
+     "pts": 24
+    },
+    {
+     "t": "Athletic Bilbao",
+     "pj": 15,
+     "g": 6,
+     "n": 5,
+     "p": 4,
+     "bp": 25,
+     "bc": 16,
+     "pts": 23
+    },
+    {
+     "t": "Real Sociedad",
+     "pj": 16,
+     "g": 7,
+     "n": 1,
+     "p": 8,
+     "bp": 26,
+     "bc": 34,
+     "pts": 22
+    },
+    {
+     "t": "Racing Santander",
+     "pj": 16,
+     "g": 6,
+     "n": 3,
+     "p": 7,
+     "bp": 25,
+     "bc": 36,
+     "pts": 21
+    },
+    {
+     "t": "Alavés",
+     "pj": 16,
+     "g": 5,
+     "n": 6,
+     "p": 5,
+     "bp": 25,
+     "bc": 24,
+     "pts": 21
+    },
+    {
+     "t": "Osasuna",
+     "pj": 15,
+     "g": 5,
+     "n": 4,
+     "p": 6,
+     "bp": 16,
+     "bc": 24,
+     "pts": 19
+    },
+    {
+     "t": "Deportivo La Corogne",
+     "pj": 15,
+     "g": 4,
+     "n": 6,
+     "p": 5,
+     "bp": 19,
+     "bc": 23,
+     "pts": 18
+    },
+    {
+     "t": "Rayo Vallecano",
+     "pj": 16,
+     "g": 5,
+     "n": 3,
+     "p": 8,
+     "bp": 18,
+     "bc": 30,
+     "pts": 18
+    },
+    {
+     "t": "Espanyol",
+     "pj": 15,
+     "g": 4,
+     "n": 5,
+     "p": 6,
+     "bp": 16,
+     "bc": 16,
+     "pts": 17
+    },
+    {
+     "t": "Valence",
+     "pj": 16,
+     "g": 4,
+     "n": 5,
+     "p": 7,
+     "bp": 14,
+     "bc": 22,
+     "pts": 17
+    },
+    {
+     "t": "Celta Vigo",
+     "pj": 15,
+     "g": 2,
+     "n": 7,
+     "p": 6,
+     "bp": 13,
+     "bc": 18,
+     "pts": 13
+    },
+    {
+     "t": "Levante",
+     "pj": 16,
+     "g": 2,
+     "n": 7,
+     "p": 7,
+     "bp": 22,
+     "bc": 30,
+     "pts": 13
+    },
+    {
+     "t": "Getafe",
+     "pj": 15,
+     "g": 3,
+     "n": 4,
+     "p": 8,
+     "bp": 8,
+     "bc": 24,
+     "pts": 13
+    },
+    {
+     "t": "Elche",
+     "pj": 16,
+     "g": 2,
+     "n": 6,
+     "p": 8,
+     "bp": 17,
+     "bc": 26,
+     "pts": 12
+    },
+    {
+     "t": "Málaga",
+     "pj": 16,
+     "g": 0,
+     "n": 5,
+     "p": 11,
+     "bp": 13,
+     "bc": 40,
+     "pts": 5
+    }
+   ],
+   "sc": [
+    {
+     "p": "Raphinha",
+     "t": "Barcelone",
+     "b": 21
+    },
+    {
+     "p": "Kylian Mbappé",
+     "t": "Real Madrid",
+     "b": 14
+    },
+    {
+     "p": "Yassir Zabiri",
+     "t": "Racing Santander",
+     "b": 12
+    },
+    {
+     "p": "Lamine Yamal",
+     "t": "Barcelone",
+     "b": 12
+    },
+    {
+     "p": "Ante Budimir",
+     "t": "Osasuna",
+     "b": 9
+    },
+    {
+     "p": "Fermín López",
+     "t": "Barcelone",
+     "b": 8
+    },
+    {
+     "p": "Roberto Fernández",
+     "t": "Espanyol",
+     "b": 8
+    }
+   ]
+  },
+  "SA": {
+   "at": "Classement au 13/12/2026 à 13h30. Source : footballwebpages.co.uk",
+   "scat": "Buteurs au 13/12/2026 au matin. Source : Virgilio",
+   "rows": [
+    {
+     "t": "Lazio",
+     "pj": 15,
+     "g": 12,
+     "n": 3,
+     "p": 0,
+     "bp": 34,
+     "bc": 13,
+     "pts": 39
+    },
+    {
+     "t": "AS Rome",
+     "pj": 15,
+     "g": 10,
+     "n": 3,
+     "p": 2,
+     "bp": 41,
+     "bc": 14,
+     "pts": 33
+    },
+    {
+     "t": "Milan AC",
+     "pj": 14,
+     "g": 10,
+     "n": 3,
+     "p": 1,
+     "bp": 30,
+     "bc": 14,
+     "pts": 33
+    },
+    {
+     "t": "Inter",
+     "pj": 14,
+     "g": 10,
+     "n": 3,
+     "p": 1,
+     "bp": 40,
+     "bc": 21,
+     "pts": 33
+    },
+    {
+     "t": "Côme",
+     "pj": 15,
+     "g": 10,
+     "n": 2,
+     "p": 3,
+     "bp": 25,
+     "bc": 13,
+     "pts": 32
+    },
+    {
+     "t": "Frosinone",
+     "pj": 15,
+     "g": 8,
+     "n": 3,
+     "p": 4,
+     "bp": 35,
+     "bc": 26,
+     "pts": 27
+    },
+    {
+     "t": "Juventus",
+     "pj": 14,
+     "g": 7,
+     "n": 3,
+     "p": 4,
+     "bp": 23,
+     "bc": 15,
+     "pts": 24
+    },
+    {
+     "t": "Bologne",
+     "pj": 15,
+     "g": 6,
+     "n": 4,
+     "p": 5,
+     "bp": 19,
+     "bc": 17,
+     "pts": 22
+    },
+    {
+     "t": "Naples",
+     "pj": 14,
+     "g": 5,
+     "n": 4,
+     "p": 5,
+     "bp": 19,
+     "bc": 15,
+     "pts": 19
+    },
+    {
+     "t": "Atalanta",
+     "pj": 14,
+     "g": 5,
+     "n": 4,
+     "p": 5,
+     "bp": 25,
+     "bc": 27,
+     "pts": 19
+    },
+    {
+     "t": "Genoa",
+     "pj": 14,
+     "g": 5,
+     "n": 2,
+     "p": 7,
+     "bp": 15,
+     "bc": 22,
+     "pts": 17
+    },
+    {
+     "t": "Cagliari",
+     "pj": 15,
+     "g": 5,
+     "n": 2,
+     "p": 8,
+     "bp": 11,
+     "bc": 21,
+     "pts": 17
+    },
+    {
+     "t": "Torino",
+     "pj": 14,
+     "g": 4,
+     "n": 3,
+     "p": 7,
+     "bp": 18,
+     "bc": 22,
+     "pts": 15
+    },
+    {
+     "t": "Lecce",
+     "pj": 15,
+     "g": 4,
+     "n": 1,
+     "p": 10,
+     "bp": 14,
+     "bc": 28,
+     "pts": 13
+    },
+    {
+     "t": "Monza",
+     "pj": 14,
+     "g": 4,
+     "n": 1,
+     "p": 9,
+     "bp": 22,
+     "bc": 29,
+     "pts": 13
+    },
+    {
+     "t": "Fiorentina",
+     "pj": 14,
+     "g": 3,
+     "n": 3,
+     "p": 8,
+     "bp": 20,
+     "bc": 30,
+     "pts": 12
+    },
+    {
+     "t": "Sassuolo",
+     "pj": 15,
+     "g": 3,
+     "n": 3,
+     "p": 9,
+     "bp": 18,
+     "bc": 33,
+     "pts": 12
+    },
+    {
+     "t": "Venise",
+     "pj": 15,
+     "g": 3,
+     "n": 2,
+     "p": 10,
+     "bp": 10,
+     "bc": 26,
+     "pts": 11
+    },
+    {
+     "t": "Udinese",
+     "pj": 15,
+     "g": 2,
+     "n": 3,
+     "p": 10,
+     "bp": 16,
+     "bc": 33,
+     "pts": 9
+    },
+    {
+     "t": "Parme",
+     "pj": 14,
+     "g": 2,
+     "n": 2,
+     "p": 10,
+     "bp": 10,
+     "bc": 26,
+     "pts": 8
+    }
+   ],
+   "sc": [
+    {
+     "p": "Donyell Malen",
+     "t": "AS Rome",
+     "b": 13
+    },
+    {
+     "p": "Gustavo Varela",
+     "t": "Monza",
+     "b": 12
+    },
+    {
+     "p": "Nikola Krstović",
+     "t": "Atalanta",
+     "b": 9
+    },
+    {
+     "p": "Marcus Thuram",
+     "t": "Inter",
+     "b": 9
+    },
+    {
+     "p": "Francesco Pio Esposito",
+     "t": "Inter",
+     "b": 8
+    },
+    {
+     "p": "Antonio Raimondo",
+     "t": "Frosinone",
+     "b": 8
+    },
+    {
+     "p": "Tasos Douvikas",
+     "t": "Côme",
+     "b": 7
+    },
+    {
+     "p": "Tijjani Noslin",
+     "t": "Lazio",
+     "b": 6
+    }
+   ]
+  },
+  "BL": {
+   "at": "Classement au 12/12/2026 au soir. Source : footballwebpages.co.uk",
+   "scat": "Buteurs. Source : DFB Datencenter",
+   "rows": [
+    {
+     "t": "Dortmund",
+     "pj": 13,
+     "g": 9,
+     "n": 3,
+     "p": 1,
+     "bp": 23,
+     "bc": 11,
+     "pts": 30
+    },
+    {
+     "t": "Bayern Munich",
+     "pj": 12,
+     "g": 7,
+     "n": 5,
+     "p": 0,
+     "bp": 31,
+     "bc": 10,
+     "pts": 26
+    },
+    {
+     "t": "Leverkusen",
+     "pj": 12,
+     "g": 8,
+     "n": 1,
+     "p": 3,
+     "bp": 29,
+     "bc": 19,
+     "pts": 25
+    },
+    {
+     "t": "Fribourg",
+     "pj": 12,
+     "g": 7,
+     "n": 3,
+     "p": 2,
+     "bp": 24,
+     "bc": 13,
+     "pts": 24
+    },
+    {
+     "t": "RB Leipzig",
+     "pj": 13,
+     "g": 7,
+     "n": 1,
+     "p": 5,
+     "bp": 36,
+     "bc": 23,
+     "pts": 22
+    },
+    {
+     "t": "Francfort",
+     "pj": 13,
+     "g": 5,
+     "n": 5,
+     "p": 3,
+     "bp": 22,
+     "bc": 25,
+     "pts": 20
+    },
+    {
+     "t": "Werder Brême",
+     "pj": 12,
+     "g": 5,
+     "n": 4,
+     "p": 3,
+     "bp": 25,
+     "bc": 20,
+     "pts": 19
+    },
+    {
+     "t": "Elversberg",
+     "pj": 13,
+     "g": 6,
+     "n": 1,
+     "p": 6,
+     "bp": 26,
+     "bc": 27,
+     "pts": 19
+    },
+    {
+     "t": "Augsbourg",
+     "pj": 13,
+     "g": 5,
+     "n": 3,
+     "p": 5,
+     "bp": 31,
+     "bc": 25,
+     "pts": 18
+    },
+    {
+     "t": "Stuttgart",
+     "pj": 13,
+     "g": 5,
+     "n": 2,
+     "p": 6,
+     "bp": 21,
+     "bc": 23,
+     "pts": 17
+    },
+    {
+     "t": "Cologne",
+     "pj": 13,
+     "g": 4,
+     "n": 4,
+     "p": 5,
+     "bp": 20,
+     "bc": 18,
+     "pts": 16
+    },
+    {
+     "t": "Mayence",
+     "pj": 12,
+     "g": 5,
+     "n": 1,
+     "p": 6,
+     "bp": 24,
+     "bc": 24,
+     "pts": 16
+    },
+    {
+     "t": "Hambourg",
+     "pj": 13,
+     "g": 5,
+     "n": 1,
+     "p": 7,
+     "bp": 13,
+     "bc": 28,
+     "pts": 16
+    },
+    {
+     "t": "Paderborn",
+     "pj": 13,
+     "g": 3,
+     "n": 4,
+     "p": 6,
+     "bp": 17,
+     "bc": 21,
+     "pts": 13
+    },
+    {
+     "t": "Hoffenheim",
+     "pj": 12,
+     "g": 4,
+     "n": 1,
+     "p": 7,
+     "bp": 17,
+     "bc": 23,
+     "pts": 13
+    },
+    {
+     "t": "Schalke 04",
+     "pj": 13,
+     "g": 2,
+     "n": 4,
+     "p": 7,
+     "bp": 9,
+     "bc": 21,
+     "pts": 10
+    },
+    {
+     "t": "Union Berlin",
+     "pj": 13,
+     "g": 1,
+     "n": 4,
+     "p": 8,
+     "bp": 11,
+     "bc": 32,
+     "pts": 7
+    },
+    {
+     "t": "Mönchengladbach",
+     "pj": 13,
+     "g": 1,
+     "n": 3,
+     "p": 9,
+     "bp": 18,
+     "bc": 34,
+     "pts": 6
+    }
+   ],
+   "sc": [
+    {
+     "p": "Niclas Füllkrug",
+     "t": "Werder Brême",
+     "b": 9
+    },
+    {
+     "p": "Patrik Schick",
+     "t": "Leverkusen",
+     "b": 8
+    },
+    {
+     "p": "Michael Olise",
+     "t": "Bayern Munich",
+     "b": 6
+    },
+    {
+     "p": "Phillip Tietz",
+     "t": "Mayence",
+     "b": 6
+    },
+    {
+     "p": "Younes Ebnoutalib",
+     "t": "Francfort",
+     "b": 6
+    },
+    {
+     "p": "Christopher Nkunku",
+     "t": "RB Leipzig",
+     "b": 5
+    },
+    {
+     "p": "Yuito Suzuki",
+     "t": "Fribourg",
+     "b": 5
+    },
+    {
+     "p": "Michael Gregoritsch",
+     "t": "Augsbourg",
+     "b": 5
+    }
+   ]
+  },
+  "L1": {
+   "at": "Classement au 12/12/2026 au soir. Source : footballwebpages.co.uk",
+   "scat": "Buteurs après la 13e journée. Source : Sports Infos",
+   "rows": [
+    {
+     "t": "PSG",
+     "pj": 14,
+     "g": 11,
+     "n": 2,
+     "p": 1,
+     "bp": 31,
+     "bc": 12,
+     "pts": 35
+    },
+    {
+     "t": "Marseille",
+     "pj": 13,
+     "g": 8,
+     "n": 0,
+     "p": 5,
+     "bp": 27,
+     "bc": 17,
+     "pts": 24
+    },
+    {
+     "t": "Paris FC",
+     "pj": 14,
+     "g": 7,
+     "n": 3,
+     "p": 4,
+     "bp": 21,
+     "bc": 13,
+     "pts": 24
+    },
+    {
+     "t": "Lyon",
+     "pj": 13,
+     "g": 7,
+     "n": 2,
+     "p": 4,
+     "bp": 19,
+     "bc": 13,
+     "pts": 23
+    },
+    {
+     "t": "Monaco",
+     "pj": 13,
+     "g": 6,
+     "n": 5,
+     "p": 2,
+     "bp": 19,
+     "bc": 14,
+     "pts": 23
+    },
+    {
+     "t": "Lille",
+     "pj": 13,
+     "g": 6,
+     "n": 4,
+     "p": 3,
+     "bp": 16,
+     "bc": 11,
+     "pts": 22
+    },
+    {
+     "t": "Brest",
+     "pj": 14,
+     "g": 6,
+     "n": 3,
+     "p": 5,
+     "bp": 23,
+     "bc": 17,
+     "pts": 21
+    },
+    {
+     "t": "Lens",
+     "pj": 14,
+     "g": 6,
+     "n": 2,
+     "p": 6,
+     "bp": 25,
+     "bc": 20,
+     "pts": 20
+    },
+    {
+     "t": "Nice",
+     "pj": 14,
+     "g": 6,
+     "n": 2,
+     "p": 6,
+     "bp": 22,
+     "bc": 19,
+     "pts": 20
+    },
+    {
+     "t": "Rennes",
+     "pj": 13,
+     "g": 6,
+     "n": 2,
+     "p": 5,
+     "bp": 28,
+     "bc": 28,
+     "pts": 20
+    },
+    {
+     "t": "Lorient",
+     "pj": 13,
+     "g": 5,
+     "n": 4,
+     "p": 4,
+     "bp": 12,
+     "bc": 11,
+     "pts": 19
+    },
+    {
+     "t": "Toulouse",
+     "pj": 14,
+     "g": 4,
+     "n": 6,
+     "p": 4,
+     "bp": 20,
+     "bc": 20,
+     "pts": 18
+    },
+    {
+     "t": "Le Mans",
+     "pj": 14,
+     "g": 3,
+     "n": 6,
+     "p": 5,
+     "bp": 17,
+     "bc": 24,
+     "pts": 15
+    },
+    {
+     "t": "Troyes",
+     "pj": 14,
+     "g": 4,
+     "n": 2,
+     "p": 8,
+     "bp": 13,
+     "bc": 24,
+     "pts": 14
+    },
+    {
+     "t": "Strasbourg",
+     "pj": 14,
+     "g": 4,
+     "n": 1,
+     "p": 9,
+     "bp": 21,
+     "bc": 27,
+     "pts": 13
+    },
+    {
+     "t": "Auxerre",
+     "pj": 14,
+     "g": 3,
+     "n": 4,
+     "p": 7,
+     "bp": 16,
+     "bc": 29,
+     "pts": 13
+    },
+    {
+     "t": "Angers",
+     "pj": 14,
+     "g": 3,
+     "n": 2,
+     "p": 9,
+     "bp": 13,
+     "bc": 30,
+     "pts": 11
+    },
+    {
+     "t": "Le Havre",
+     "pj": 14,
+     "g": 2,
+     "n": 2,
+     "p": 10,
+     "bp": 14,
+     "bc": 28,
+     "pts": 8
+    }
+   ],
+   "sc": [
+    {
+     "p": "Estéban Lepaul",
+     "t": "Rennes",
+     "b": 11
+    },
+    {
+     "p": "Amine Gouiri",
+     "t": "Marseille",
+     "b": 9
+    },
+    {
+     "p": "Elye Wahi",
+     "t": "Nice",
+     "b": 9
+    },
+    {
+     "p": "Lassine Sinayoko",
+     "t": "Paris FC",
+     "b": 9
+    },
+    {
+     "p": "Cameron Archer",
+     "t": "Auxerre",
+     "b": 7
+    },
+    {
+     "p": "Abdallah Dipo Sima",
+     "t": "Lens",
+     "b": 6
+    },
+    {
+     "p": "Ferran Torres",
+     "t": "PSG",
+     "b": 6
+    },
+    {
+     "p": "Boulaye Dia",
+     "t": "Rennes",
+     "b": 6
+    }
+   ]
+  }
+ },
+ "formBase": {
+  "Leeds": [
+   [
+    3,
+    "Chelsea"
+   ],
+   [
+    3,
+    "Coventry"
+   ],
+   [
+    0,
+    "Manchester City"
+   ],
+   [
+    3,
+    "Ipswich"
+   ],
+   [
+    1,
+    "Liverpool"
+   ]
+  ],
+  "Bournemouth": [
+   [
+    3,
+    "Ipswich"
+   ],
+   [
+    3,
+    "Nottingham Forest"
+   ],
+   [
+    3,
+    "Fulham"
+   ],
+   [
+    1,
+    "Brighton"
+   ],
+   [
+    0,
+    "Hull City"
+   ]
+  ],
+  "Brentford": [
+   [
+    3,
+    "Everton"
+   ],
+   [
+    3,
+    "Manchester United"
+   ],
+   [
+    1,
+    "Arsenal"
+   ],
+   [
+    1,
+    "Manchester City"
+   ],
+   [
+    3,
+    "Fulham"
+   ]
+  ],
+  "Tottenham": [
+   [
+    0,
+    "Leeds"
+   ],
+   [
+    3,
+    "Ipswich"
+   ],
+   [
+    3,
+    "Sunderland"
+   ],
+   [
+    1,
+    "Fulham"
+   ],
+   [
+    1,
+    "Arsenal"
+   ]
+  ],
+  "Hull City": [
+   [
+    0,
+    "Arsenal"
+   ],
+   [
+    3,
+    "Brighton"
+   ],
+   [
+    3,
+    "Crystal Palace"
+   ],
+   [
+    1,
+    "Nottingham Forest"
+   ],
+   [
+    3,
+    "Bournemouth"
+   ]
+  ],
+  "Liverpool": [
+   [
+    3,
+    "Manchester United"
+   ],
+   [
+    1,
+    "Everton"
+   ],
+   [
+    3,
+    "Sunderland"
+   ],
+   [
+    0,
+    "Chelsea"
+   ],
+   [
+    1,
+    "Leeds"
+   ]
+  ],
+  "Newcastle": [
+   [
+    1,
+    "Arsenal"
+   ],
+   [
+    3,
+    "Brighton"
+   ],
+   [
+    3,
+    "Manchester United"
+   ],
+   [
+    0,
+    "Sunderland"
+   ],
+   [
+    3,
+    "Ipswich"
+   ]
+  ],
+  "Arsenal": [
+   [
+    3,
+    "Hull City"
+   ],
+   [
+    1,
+    "Newcastle"
+   ],
+   [
+    1,
+    "Manchester City"
+   ],
+   [
+    1,
+    "Brentford"
+   ],
+   [
+    1,
+    "Tottenham"
+   ]
+  ],
+  "Coventry": [
+   [
+    0,
+    "Everton"
+   ],
+   [
+    3,
+    "Crystal Palace"
+   ],
+   [
+    0,
+    "Leeds"
+   ],
+   [
+    3,
+    "Ipswich"
+   ],
+   [
+    0,
+    "Manchester United"
+   ]
+  ],
+  "Aston Villa": [
+   [
+    1,
+    "Manchester United"
+   ],
+   [
+    1,
+    "Sunderland"
+   ],
+   [
+    1,
+    "Ipswich"
+   ],
+   [
+    3,
+    "Everton"
+   ],
+   [
+    1,
+    "Crystal Palace"
+   ]
+  ],
+  "Brighton": [
+   [
+    3,
+    "Brentford"
+   ],
+   [
+    0,
+    "Hull City"
+   ],
+   [
+    0,
+    "Newcastle"
+   ],
+   [
+    1,
+    "Bournemouth"
+   ],
+   [
+    1,
+    "Nottingham Forest"
+   ]
+  ],
+  "Nottingham Forest": [
+   [
+    3,
+    "Manchester City"
+   ],
+   [
+    0,
+    "Bournemouth"
+   ],
+   [
+    3,
+    "Chelsea"
+   ],
+   [
+    1,
+    "Hull City"
+   ],
+   [
+    1,
+    "Brighton"
+   ]
+  ],
+  "Everton": [
+   [
+    3,
+    "Coventry"
+   ],
+   [
+    0,
+    "Brentford"
+   ],
+   [
+    1,
+    "Liverpool"
+   ],
+   [
+    0,
+    "Aston Villa"
+   ],
+   [
+    1,
+    "Fulham"
+   ]
+  ],
+  "Manchester City": [
+   [
+    1,
+    "Fulham"
+   ],
+   [
+    1,
+    "Arsenal"
+   ],
+   [
+    3,
+    "Leeds"
+   ],
+   [
+    1,
+    "Brentford"
+   ],
+   [
+    1,
+    "Chelsea"
+   ]
+  ],
+  "Chelsea": [
+   [
+    0,
+    "Leeds"
+   ],
+   [
+    0,
+    "Nottingham Forest"
+   ],
+   [
+    3,
+    "Crystal Palace"
+   ],
+   [
+    3,
+    "Liverpool"
+   ],
+   [
+    1,
+    "Manchester City"
+   ]
+  ],
+  "Sunderland": [
+   [
+    3,
+    "Chelsea"
+   ],
+   [
+    1,
+    "Aston Villa"
+   ],
+   [
+    0,
+    "Tottenham"
+   ],
+   [
+    0,
+    "Liverpool"
+   ],
+   [
+    3,
+    "Newcastle"
+   ]
+  ],
+  "Fulham": [
+   [
+    1,
+    "Manchester City"
+   ],
+   [
+    0,
+    "Bournemouth"
+   ],
+   [
+    1,
+    "Tottenham"
+   ],
+   [
+    1,
+    "Everton"
+   ],
+   [
+    0,
+    "Brentford"
+   ]
+  ],
+  "Manchester United": [
+   [
+    1,
+    "Aston Villa"
+   ],
+   [
+    0,
+    "Liverpool"
+   ],
+   [
+    0,
+    "Brentford"
+   ],
+   [
+    0,
+    "Newcastle"
+   ],
+   [
+    3,
+    "Coventry"
+   ]
+  ],
+  "Crystal Palace": [
+   [
+    0,
+    "Liverpool"
+   ],
+   [
+    0,
+    "Coventry"
+   ],
+   [
+    0,
+    "Hull City"
+   ],
+   [
+    0,
+    "Chelsea"
+   ],
+   [
+    1,
+    "Aston Villa"
+   ]
+  ],
+  "Ipswich": [
+   [
+    0,
+    "Tottenham"
+   ],
+   [
+    1,
+    "Aston Villa"
+   ],
+   [
+    0,
+    "Coventry"
+   ],
+   [
+    0,
+    "Leeds"
+   ],
+   [
+    0,
+    "Newcastle"
+   ]
+  ],
+  "Barcelone": [
+   [
+    3,
+    "Villarreal"
+   ],
+   [
+    3,
+    "Deportivo La Corogne"
+   ],
+   [
+    3,
+    "Atlético Madrid"
+   ],
+   [
+    3,
+    "Celta Vigo"
+   ],
+   [
+    3,
+    "Málaga"
+   ]
+  ],
+  "Real Madrid": [
+   [
+    3,
+    "Valence"
+   ],
+   [
+    3,
+    "Celta Vigo"
+   ],
+   [
+    0,
+    "Alavés"
+   ],
+   [
+    3,
+    "Real Sociedad"
+   ],
+   [
+    1,
+    "Athletic Bilbao"
+   ]
+  ],
+  "Villarreal": [
+   [
+    3,
+    "Getafe"
+   ],
+   [
+    0,
+    "Barcelone"
+   ],
+   [
+    3,
+    "Celta Vigo"
+   ],
+   [
+    3,
+    "Real Sociedad"
+   ],
+   [
+    3,
+    "Rayo Vallecano"
+   ]
+  ],
+  "Racing Santander": [
+   [
+    0,
+    "Real Madrid"
+   ],
+   [
+    3,
+    "Málaga"
+   ],
+   [
+    3,
+    "Real Sociedad"
+   ],
+   [
+    3,
+    "Levante"
+   ],
+   [
+    0,
+    "Deportivo La Corogne"
+   ]
+  ],
+  "Athletic Bilbao": [
+   [
+    1,
+    "Osasuna"
+   ],
+   [
+    0,
+    "Espanyol"
+   ],
+   [
+    3,
+    "Málaga"
+   ],
+   [
+    1,
+    "Real Madrid"
+   ],
+   [
+    3,
+    "Rayo Vallecano"
+   ]
+  ],
+  "Betis": [
+   [
+    3,
+    "Málaga"
+   ],
+   [
+    3,
+    "Elche"
+   ],
+   [
+    1,
+    "Séville"
+   ],
+   [
+    0,
+    "Rayo Vallecano"
+   ],
+   [
+    3,
+    "Atlético Madrid"
+   ]
+  ],
+  "Valence": [
+   [
+    3,
+    "Elche"
+   ],
+   [
+    0,
+    "Real Madrid"
+   ],
+   [
+    3,
+    "Rayo Vallecano"
+   ],
+   [
+    1,
+    "Osasuna"
+   ],
+   [
+    3,
+    "Getafe"
+   ]
+  ],
+  "Séville": [
+   [
+    1,
+    "Alavés"
+   ],
+   [
+    1,
+    "Betis"
+   ],
+   [
+    3,
+    "Real Sociedad"
+   ],
+   [
+    3,
+    "Málaga"
+   ],
+   [
+    1,
+    "Elche"
+   ]
+  ],
+  "Atlético Madrid": [
+   [
+    0,
+    "Barcelone"
+   ],
+   [
+    3,
+    "Getafe"
+   ],
+   [
+    3,
+    "Elche"
+   ],
+   [
+    0,
+    "Barcelone"
+   ],
+   [
+    0,
+    "Betis"
+   ]
+  ],
+  "Espanyol": [
+   [
+    3,
+    "Villarreal"
+   ],
+   [
+    1,
+    "Deportivo La Corogne"
+   ],
+   [
+    3,
+    "Athletic Bilbao"
+   ],
+   [
+    1,
+    "Getafe"
+   ],
+   [
+    1,
+    "Alavés"
+   ]
+  ],
+  "Alavés": [
+   [
+    1,
+    "Séville"
+   ],
+   [
+    3,
+    "Deportivo La Corogne"
+   ],
+   [
+    3,
+    "Real Madrid"
+   ],
+   [
+    1,
+    "Espanyol"
+   ],
+   [
+    1,
+    "Levante"
+   ]
+  ],
+  "Osasuna": [
+   [
+    0,
+    "Deportivo La Corogne"
+   ],
+   [
+    1,
+    "Athletic Bilbao"
+   ],
+   [
+    3,
+    "Málaga"
+   ],
+   [
+    1,
+    "Valence"
+   ],
+   [
+    3,
+    "Elche"
+   ]
+  ],
+  "Deportivo La Corogne": [
+   [
+    3,
+    "Osasuna"
+   ],
+   [
+    1,
+    "Espanyol"
+   ],
+   [
+    0,
+    "Alavés"
+   ],
+   [
+    0,
+    "Barcelone"
+   ],
+   [
+    3,
+    "Racing Santander"
+   ]
+  ],
+  "Rayo Vallecano": [
+   [
+    0,
+    "Valence"
+   ],
+   [
+    3,
+    "Betis"
+   ],
+   [
+    3,
+    "Levante"
+   ],
+   [
+    0,
+    "Athletic Bilbao"
+   ],
+   [
+    0,
+    "Villarreal"
+   ]
+  ],
+  "Getafe": [
+   [
+    3,
+    "Séville"
+   ],
+   [
+    0,
+    "Villarreal"
+   ],
+   [
+    0,
+    "Atlético Madrid"
+   ],
+   [
+    1,
+    "Espanyol"
+   ],
+   [
+    0,
+    "Valence"
+   ]
+  ],
+  "Levante": [
+   [
+    1,
+    "Celta Vigo"
+   ],
+   [
+    1,
+    "Elche"
+   ],
+   [
+    0,
+    "Racing Santander"
+   ],
+   [
+    0,
+    "Rayo Vallecano"
+   ],
+   [
+    1,
+    "Alavés"
+   ]
+  ],
+  "Real Sociedad": [
+   [
+    3,
+    "Rayo Vallecano"
+   ],
+   [
+    0,
+    "Racing Santander"
+   ],
+   [
+    0,
+    "Séville"
+   ],
+   [
+    0,
+    "Real Madrid"
+   ],
+   [
+    0,
+    "Villarreal"
+   ]
+  ],
+  "Elche": [
+   [
+    0,
+    "Betis"
+   ],
+   [
+    1,
+    "Levante"
+   ],
+   [
+    0,
+    "Atlético Madrid"
+   ],
+   [
+    0,
+    "Osasuna"
+   ],
+   [
+    1,
+    "Séville"
+   ]
+  ],
+  "Celta Vigo": [
+   [
+    0,
+    "Rayo Vallecano"
+   ],
+   [
+    1,
+    "Levante"
+   ],
+   [
+    0,
+    "Real Madrid"
+   ],
+   [
+    0,
+    "Villarreal"
+   ],
+   [
+    0,
+    "Barcelone"
+   ]
+  ],
+  "Málaga": [
+   [
+    0,
+    "Racing Santander"
+   ],
+   [
+    0,
+    "Osasuna"
+   ],
+   [
+    0,
+    "Athletic Bilbao"
+   ],
+   [
+    0,
+    "Séville"
+   ],
+   [
+    0,
+    "Barcelone"
+   ]
+  ],
+  "AS Rome": [
+   [
+    3,
+    "Udinese"
+   ],
+   [
+    3,
+    "Sassuolo"
+   ],
+   [
+    3,
+    "Parme"
+   ],
+   [
+    3,
+    "Monza"
+   ],
+   [
+    0,
+    "Bologne"
+   ]
+  ],
+  "Milan AC": [
+   [
+    3,
+    "Inter"
+   ],
+   [
+    3,
+    "Genoa"
+   ],
+   [
+    3,
+    "Frosinone"
+   ],
+   [
+    3,
+    "Cagliari"
+   ],
+   [
+    3,
+    "Parme"
+   ]
+  ],
+  "Lazio": [
+   [
+    3,
+    "Cagliari"
+   ],
+   [
+    1,
+    "Naples"
+   ],
+   [
+    3,
+    "Lecce"
+   ],
+   [
+    3,
+    "Torino"
+   ],
+   [
+    1,
+    "Atalanta"
+   ]
+  ],
+  "Bologne": [
+   [
+    3,
+    "Monza"
+   ],
+   [
+    3,
+    "Parme"
+   ],
+   [
+    1,
+    "Udinese"
+   ],
+   [
+    1,
+    "Venise"
+   ],
+   [
+    3,
+    "AS Rome"
+   ]
+  ],
+  "Côme": [
+   [
+    3,
+    "Venise"
+   ],
+   [
+    0,
+    "Inter"
+   ],
+   [
+    3,
+    "Cagliari"
+   ],
+   [
+    3,
+    "Juventus"
+   ],
+   [
+    0,
+    "Monza"
+   ]
+  ],
+  "Inter": [
+   [
+    0,
+    "Milan AC"
+   ],
+   [
+    3,
+    "Côme"
+   ],
+   [
+    1,
+    "Atalanta"
+   ],
+   [
+    3,
+    "Genoa"
+   ],
+   [
+    1,
+    "Frosinone"
+   ]
+  ],
+  "Juventus": [
+   [
+    3,
+    "Naples"
+   ],
+   [
+    1,
+    "Fiorentina"
+   ],
+   [
+    3,
+    "Venise"
+   ],
+   [
+    0,
+    "Côme"
+   ],
+   [
+    3,
+    "Udinese"
+   ]
+  ],
+  "Frosinone": [
+   [
+    0,
+    "Cagliari"
+   ],
+   [
+    0,
+    "Milan AC"
+   ],
+   [
+    3,
+    "Parme"
+   ],
+   [
+    1,
+    "Inter"
+   ],
+   [
+    3,
+    "Udinese"
+   ]
+  ],
+  "Genoa": [
+   [
+    3,
+    "Lecce"
+   ],
+   [
+    0,
+    "Milan AC"
+   ],
+   [
+    3,
+    "Sassuolo"
+   ],
+   [
+    0,
+    "Inter"
+   ],
+   [
+    1,
+    "Torino"
+   ]
+  ],
+  "Atalanta": [
+   [
+    0,
+    "Parme"
+   ],
+   [
+    3,
+    "Monza"
+   ],
+   [
+    1,
+    "Inter"
+   ],
+   [
+    3,
+    "Lecce"
+   ],
+   [
+    1,
+    "Lazio"
+   ]
+  ],
+  "Naples": [
+   [
+    0,
+    "Juventus"
+   ],
+   [
+    1,
+    "Lazio"
+   ],
+   [
+    3,
+    "Torino"
+   ],
+   [
+    1,
+    "Sassuolo"
+   ],
+   [
+    0,
+    "Lecce"
+   ]
+  ],
+  "Fiorentina": [
+   [
+    3,
+    "Sassuolo"
+   ],
+   [
+    1,
+    "Juventus"
+   ],
+   [
+    0,
+    "Monza"
+   ],
+   [
+    0,
+    "Udinese"
+   ],
+   [
+    3,
+    "Cagliari"
+   ]
+  ],
+  "Venise": [
+   [
+    3,
+    "Udinese"
+   ],
+   [
+    0,
+    "Juventus"
+   ],
+   [
+    1,
+    "Bologne"
+   ],
+   [
+    3,
+    "Sassuolo"
+   ],
+   [
+    1,
+    "Cagliari"
+   ]
+  ],
+  "Monza": [
+   [
+    0,
+    "Bologne"
+   ],
+   [
+    0,
+    "Atalanta"
+   ],
+   [
+    3,
+    "Fiorentina"
+   ],
+   [
+    0,
+    "AS Rome"
+   ],
+   [
+    3,
+    "Côme"
+   ]
+  ],
+  "Cagliari": [
+   [
+    3,
+    "Frosinone"
+   ],
+   [
+    0,
+    "Côme"
+   ],
+   [
+    0,
+    "Milan AC"
+   ],
+   [
+    0,
+    "Fiorentina"
+   ],
+   [
+    1,
+    "Venise"
+   ]
+  ],
+  "Parme": [
+   [
+    3,
+    "Atalanta"
+   ],
+   [
+    0,
+    "Bologne"
+   ],
+   [
+    0,
+    "AS Rome"
+   ],
+   [
+    0,
+    "Frosinone"
+   ],
+   [
+    0,
+    "Milan AC"
+   ]
+  ],
+  "Udinese": [
+   [
+    0,
+    "Venise"
+   ],
+   [
+    1,
+    "Bologne"
+   ],
+   [
+    3,
+    "Fiorentina"
+   ],
+   [
+    0,
+    "Juventus"
+   ],
+   [
+    0,
+    "Frosinone"
+   ]
+  ],
+  "Lecce": [
+   [
+    0,
+    "Genoa"
+   ],
+   [
+    1,
+    "Torino"
+   ],
+   [
+    0,
+    "Lazio"
+   ],
+   [
+    0,
+    "Atalanta"
+   ],
+   [
+    3,
+    "Naples"
+   ]
+  ],
+  "Torino": [
+   [
+    0,
+    "Frosinone"
+   ],
+   [
+    1,
+    "Lecce"
+   ],
+   [
+    0,
+    "Naples"
+   ],
+   [
+    0,
+    "Lazio"
+   ],
+   [
+    1,
+    "Genoa"
+   ]
+  ],
+  "Sassuolo": [
+   [
+    0,
+    "Fiorentina"
+   ],
+   [
+    0,
+    "AS Rome"
+   ],
+   [
+    0,
+    "Genoa"
+   ],
+   [
+    1,
+    "Naples"
+   ],
+   [
+    0,
+    "Venise"
+   ]
+  ],
+  "Dortmund": [
+   [
+    3,
+    "Elversberg"
+   ],
+   [
+    3,
+    "Mönchengladbach"
+   ],
+   [
+    0,
+    "Leverkusen"
+   ],
+   [
+    3,
+    "Schalke 04"
+   ],
+   [
+    3,
+    "Augsbourg"
+   ]
+  ],
+  "Francfort": [
+   [
+    1,
+    "Paderborn"
+   ],
+   [
+    3,
+    "Hoffenheim"
+   ],
+   [
+    1,
+    "Stuttgart"
+   ],
+   [
+    3,
+    "Werder Brême"
+   ],
+   [
+    1,
+    "Mönchengladbach"
+   ]
+  ],
+  "Bayern Munich": [
+   [
+    1,
+    "Dortmund"
+   ],
+   [
+    3,
+    "Mayence"
+   ],
+   [
+    1,
+    "Cologne"
+   ],
+   [
+    1,
+    "Hambourg"
+   ],
+   [
+    3,
+    "Paderborn"
+   ]
+  ],
+  "Leverkusen": [
+   [
+    0,
+    "Stuttgart"
+   ],
+   [
+    3,
+    "Cologne"
+   ],
+   [
+    3,
+    "Paderborn"
+   ],
+   [
+    3,
+    "Dortmund"
+   ],
+   [
+    3,
+    "Mönchengladbach"
+   ]
+  ],
+  "Fribourg": [
+   [
+    3,
+    "Augsbourg"
+   ],
+   [
+    3,
+    "Union Berlin"
+   ],
+   [
+    3,
+    "Elversberg"
+   ],
+   [
+    1,
+    "RB Leipzig"
+   ],
+   [
+    1,
+    "Hoffenheim"
+   ]
+  ],
+  "Stuttgart": [
+   [
+    3,
+    "Werder Brême"
+   ],
+   [
+    1,
+    "Schalke 04"
+   ],
+   [
+    1,
+    "Francfort"
+   ],
+   [
+    0,
+    "Elversberg"
+   ],
+   [
+    3,
+    "Union Berlin"
+   ]
+  ],
+  "Werder Brême": [
+   [
+    3,
+    "Hoffenheim"
+   ],
+   [
+    0,
+    "Stuttgart"
+   ],
+   [
+    3,
+    "Hambourg"
+   ],
+   [
+    1,
+    "Mönchengladbach"
+   ],
+   [
+    0,
+    "Francfort"
+   ]
+  ],
+  "RB Leipzig": [
+   [
+    3,
+    "Augsbourg"
+   ],
+   [
+    3,
+    "Union Berlin"
+   ],
+   [
+    1,
+    "Fribourg"
+   ],
+   [
+    0,
+    "Mayence"
+   ],
+   [
+    0,
+    "Cologne"
+   ]
+  ],
+  "Augsbourg": [
+   [
+    0,
+    "RB Leipzig"
+   ],
+   [
+    3,
+    "Mayence"
+   ],
+   [
+    3,
+    "Hoffenheim"
+   ],
+   [
+    3,
+    "Cologne"
+   ],
+   [
+    0,
+    "Dortmund"
+   ]
+  ],
+  "Elversberg": [
+   [
+    0,
+    "Dortmund"
+   ],
+   [
+    0,
+    "Fribourg"
+   ],
+   [
+    0,
+    "Cologne"
+   ],
+   [
+    3,
+    "Stuttgart"
+   ],
+   [
+    3,
+    "Paderborn"
+   ]
+  ],
+  "Cologne": [
+   [
+    0,
+    "Leverkusen"
+   ],
+   [
+    1,
+    "Bayern Munich"
+   ],
+   [
+    3,
+    "Elversberg"
+   ],
+   [
+    0,
+    "Augsbourg"
+   ],
+   [
+    3,
+    "RB Leipzig"
+   ]
+  ],
+  "Hoffenheim": [
+   [
+    0,
+    "Werder Brême"
+   ],
+   [
+    3,
+    "Schalke 04"
+   ],
+   [
+    0,
+    "Francfort"
+   ],
+   [
+    0,
+    "Augsbourg"
+   ],
+   [
+    1,
+    "Fribourg"
+   ]
+  ],
+  "Hambourg": [
+   [
+    3,
+    "Mönchengladbach"
+   ],
+   [
+    0,
+    "Werder Brême"
+   ],
+   [
+    1,
+    "Bayern Munich"
+   ],
+   [
+    3,
+    "Union Berlin"
+   ],
+   [
+    0,
+    "Schalke 04"
+   ]
+  ],
+  "Mayence": [
+   [
+    0,
+    "Elversberg"
+   ],
+   [
+    0,
+    "Bayern Munich"
+   ],
+   [
+    0,
+    "Augsbourg"
+   ],
+   [
+    3,
+    "Union Berlin"
+   ],
+   [
+    3,
+    "RB Leipzig"
+   ]
+  ],
+  "Paderborn": [
+   [
+    1,
+    "Francfort"
+   ],
+   [
+    0,
+    "Leverkusen"
+   ],
+   [
+    3,
+    "Schalke 04"
+   ],
+   [
+    0,
+    "Bayern Munich"
+   ],
+   [
+    0,
+    "Elversberg"
+   ]
+  ],
+  "Schalke 04": [
+   [
+    0,
+    "Hoffenheim"
+   ],
+   [
+    1,
+    "Stuttgart"
+   ],
+   [
+    0,
+    "Paderborn"
+   ],
+   [
+    0,
+    "Dortmund"
+   ],
+   [
+    3,
+    "Hambourg"
+   ]
+  ],
+  "Mönchengladbach": [
+   [
+    0,
+    "Hambourg"
+   ],
+   [
+    0,
+    "Dortmund"
+   ],
+   [
+    1,
+    "Werder Brême"
+   ],
+   [
+    0,
+    "Leverkusen"
+   ],
+   [
+    1,
+    "Francfort"
+   ]
+  ],
+  "Union Berlin": [
+   [
+    0,
+    "Fribourg"
+   ],
+   [
+    0,
+    "RB Leipzig"
+   ],
+   [
+    0,
+    "Mayence"
+   ],
+   [
+    0,
+    "Hambourg"
+   ],
+   [
+    0,
+    "Stuttgart"
+   ]
+  ],
+  "PSG": [
+   [
+    3,
+    "Le Havre"
+   ],
+   [
+    3,
+    "Troyes"
+   ],
+   [
+    3,
+    "Nice"
+   ],
+   [
+    3,
+    "Lorient"
+   ],
+   [
+    3,
+    "Toulouse"
+   ]
+  ],
+  "Marseille": [
+   [
+    3,
+    "Toulouse"
+   ],
+   [
+    3,
+    "Lens"
+   ],
+   [
+    0,
+    "Le Mans"
+   ],
+   [
+    3,
+    "Auxerre"
+   ],
+   [
+    3,
+    "Nice"
+   ]
+  ],
+  "Nice": [
+   [
+    3,
+    "Rennes"
+   ],
+   [
+    3,
+    "Angers"
+   ],
+   [
+    0,
+    "PSG"
+   ],
+   [
+    3,
+    "Troyes"
+   ],
+   [
+    0,
+    "Marseille"
+   ]
+  ],
+  "Brest": [
+   [
+    3,
+    "Lorient"
+   ],
+   [
+    3,
+    "Lyon"
+   ],
+   [
+    3,
+    "Strasbourg"
+   ],
+   [
+    3,
+    "Paris FC"
+   ],
+   [
+    0,
+    "Rennes"
+   ]
+  ],
+  "Paris FC": [
+   [
+    3,
+    "Monaco"
+   ],
+   [
+    3,
+    "Auxerre"
+   ],
+   [
+    3,
+    "Angers"
+   ],
+   [
+    0,
+    "Brest"
+   ],
+   [
+    1,
+    "Le Mans"
+   ]
+  ],
+  "Monaco": [
+   [
+    0,
+    "Paris FC"
+   ],
+   [
+    1,
+    "Le Mans"
+   ],
+   [
+    1,
+    "Auxerre"
+   ],
+   [
+    3,
+    "Lyon"
+   ],
+   [
+    3,
+    "Angers"
+   ]
+  ],
+  "Le Mans": [
+   [
+    0,
+    "Troyes"
+   ],
+   [
+    1,
+    "Monaco"
+   ],
+   [
+    3,
+    "Marseille"
+   ],
+   [
+    3,
+    "Lille"
+   ],
+   [
+    1,
+    "Paris FC"
+   ]
+  ],
+  "Lyon": [
+   [
+    3,
+    "Angers"
+   ],
+   [
+    0,
+    "Brest"
+   ],
+   [
+    3,
+    "Lille"
+   ],
+   [
+    0,
+    "Monaco"
+   ],
+   [
+    3,
+    "Troyes"
+   ]
+  ],
+  "Lille": [
+   [
+    3,
+    "Lens"
+   ],
+   [
+    3,
+    "Rennes"
+   ],
+   [
+    0,
+    "Lyon"
+   ],
+   [
+    0,
+    "Le Mans"
+   ],
+   [
+    1,
+    "Auxerre"
+   ]
+  ],
+  "Lorient": [
+   [
+    0,
+    "Brest"
+   ],
+   [
+    3,
+    "Le Havre"
+   ],
+   [
+    1,
+    "Rennes"
+   ],
+   [
+    0,
+    "PSG"
+   ],
+   [
+    3,
+    "Strasbourg"
+   ]
+  ],
+  "Toulouse": [
+   [
+    3,
+    "Strasbourg"
+   ],
+   [
+    1,
+    "Lens"
+   ],
+   [
+    3,
+    "Rennes"
+   ],
+   [
+    0,
+    "PSG"
+   ],
+   [
+    1,
+    "Auxerre"
+   ]
+  ],
+  "Lens": [
+   [
+    0,
+    "Lille"
+   ],
+   [
+    0,
+    "Marseille"
+   ],
+   [
+    1,
+    "Toulouse"
+   ],
+   [
+    3,
+    "Angers"
+   ],
+   [
+    0,
+    "Le Havre"
+   ]
+  ],
+  "Rennes": [
+   [
+    0,
+    "Nice"
+   ],
+   [
+    0,
+    "Lille"
+   ],
+   [
+    1,
+    "Lorient"
+   ],
+   [
+    0,
+    "Toulouse"
+   ],
+   [
+    3,
+    "Brest"
+   ]
+  ],
+  "Troyes": [
+   [
+    3,
+    "Le Mans"
+   ],
+   [
+    0,
+    "PSG"
+   ],
+   [
+    3,
+    "Le Havre"
+   ],
+   [
+    0,
+    "Nice"
+   ],
+   [
+    0,
+    "Lyon"
+   ]
+  ],
+  "Strasbourg": [
+   [
+    3,
+    "Auxerre"
+   ],
+   [
+    0,
+    "Toulouse"
+   ],
+   [
+    0,
+    "Brest"
+   ],
+   [
+    3,
+    "Le Havre"
+   ],
+   [
+    0,
+    "Lorient"
+   ]
+  ],
+  "Auxerre": [
+   [
+    0,
+    "Paris FC"
+   ],
+   [
+    1,
+    "Monaco"
+   ],
+   [
+    0,
+    "Marseille"
+   ],
+   [
+    1,
+    "Lille"
+   ],
+   [
+    1,
+    "Toulouse"
+   ]
+  ],
+  "Le Havre": [
+   [
+    0,
+    "PSG"
+   ],
+   [
+    0,
+    "Lorient"
+   ],
+   [
+    0,
+    "Troyes"
+   ],
+   [
+    0,
+    "Strasbourg"
+   ],
+   [
+    3,
+    "Lens"
+   ]
+  ],
+  "Angers": [
+   [
+    0,
+    "Lyon"
+   ],
+   [
+    0,
+    "Nice"
+   ],
+   [
+    0,
+    "Paris FC"
+   ],
+   [
+    0,
+    "Lens"
+   ],
+   [
+    0,
+    "Monaco"
+   ]
+  ]
+ },
+ "formEU": {
+  "Aarhus": "LDDWW",
+  "Ajax": "LWWWL",
+  "Borac Banja Luka": "LWLLL",
+  "Braga": "LWDWL",
+  "Brann": "WWDLW",
+  "Copenhague": "WDWLD",
+  "Étoile rouge de Belgrade": "LDWDW",
+  "CSKA Sofia": "LDLLW",
+  "Egnatia": "DDLWW",
+  "La Gantoise": "WLDDW",
+  "Hajduk Split": "WWLLL",
+  "Hearts": "DLLLW",
+  "Iberia 1999": "LDLWL",
+  "Inter Club d'Escaldes": "LLLWL",
+  "Jablonec": "LDDWL",
+  "Kairat Almaty": "DLDWL",
+  "Kauno Žalgiris": "LLLWL",
+  "KuPS Kuopio": "LLDLL",
+  "Lincoln Red Imps": "LLWLL",
+  "Lugano": "WWWLD",
+  "Midtjylland": "DLLWW",
+  "Mjällby": "WDWLL",
+  "Nordsjælland": "DDLWW",
+  "Pafos": "LDLLW",
+  "Panathinaïkos": "WWWLL",
+  "Riga": "DDDLL",
+  "Saint-Trond": "WWDWW",
+  "Thoune": "LLWLL",
+  "Trabzonspor": "WWLWW",
+  "Twente": "WWWLL",
+  "Universitatea Craiova": "DWWLW",
+  "AEK Athènes": "LLLLD",
+  "Bodø/Glimt": "WLDWL",
+  "Club Bruges": "WWWLL",
+  "Fenerbahçe": "LDWWD",
+  "Feyenoord": "WLLLL",
+  "Galatasaray": "LWWWD",
+  "LASK": "LWWLD",
+  "Porto": "LLWWW",
+  "PSV Eindhoven": "LWLLD",
+  "Sabah": "WLLLL",
+  "Shakhtar Donetsk": "WLLLW",
+  "Slavia Prague": "LDLLW",
+  "Slovan Bratislava": "LLLLL",
+  "Sporting CP": "WLWDD",
+  "Viking": "DLWLW",
+  "AZ Alkmaar": "WWLWW",
+  "Dinamo Zagreb": "WLWLL",
+  "Ararat-Arménie": "LLLLL",
+  "Celje": "LDWDD",
+  "Salzbourg": "LDLWW",
+  "Beşiktaş": "WDLWL",
+  "Union Saint-Gilloise": "DWWDD",
+  "Celtic": "LLWWW",
+  "Sparta Prague": "DLLLL",
+  "Ferencváros": "WWWDL",
+  "Hapoel Beer-Sheva": "LLLLL",
+  "Jagiellonia": "WLLDD",
+  "Lech Poznań": "LDLDW",
+  "Torreense": "LLWLL",
+  "Levski Sofia": "DWWLD",
+  "Lillestrøm": "DLLDD",
+  "NEC Nimègue": "DWWWW",
+  "Benfica": "WWWLW",
+  "Olympiakos": "WWDLD",
+  "Anderlecht": "LWWWL",
+  "Viktoria Plzeň": "LLWWW",
+  "Omonia Nicosie": "WLLLL",
+  "Sturm Graz": "LWLLL",
+  "OFI Crète": "LLWLL"
+ }
+}

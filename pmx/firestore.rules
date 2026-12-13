@@ -1,0 +1,50 @@
+rules_version = '2';
+// Règles de sécurité de Prono Max.
+// À coller dans : Console Firebase → Firestore Database → Règles → Publier.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // Matchs, classements, archives : tout le monde lit, seul l'admin écrit
+    // (la synchro automatique écrit avec la clé de service, qui passe outre ces règles).
+    match /matches/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /info/{id}    { allow read: if true; allow write: if isAdmin(); }
+    match /archive/{id} { allow read: if true; allow write: if isAdmin(); }
+
+    // Liste des admins : chacun peut seulement vérifier s'il en fait partie.
+    match /admins/{uid} { allow read: if signedIn() && request.auth.uid == uid; allow write: if false; }
+
+    // Jetons pour les notifications de rappel : privés.
+    match /tokens/{uid} { allow read, write: if signedIn() && request.auth.uid == uid; }
+
+    // Données internes de la synchro : invisibles pour les joueurs.
+    match /meta/{id} { allow read, write: if false; }
+
+    // Pronos des joueurs.
+    match /picks/{uid} {
+      allow read: if signedIn();
+      allow delete: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create, update: if isAdmin() || (signedIn() && request.auth.uid == uid && validPick());
+
+      function validPick() {
+        let d = request.resource.data;
+        let before = resource == null ? {} : resource.data.get('p', {});
+        let changed = d.p.diff(before).affectedKeys();
+        return d.keys().hasOnly(['name','p','lg','own','av','rx','fav','favAt','sb','cm','lm'])
+          && d.name is string && d.name.size() <= 20
+          && d.p is map && d.lm is string
+          && (
+            changed.size() == 0
+            // Un seul match modifié à la fois, et seulement AVANT son coup d'envoi (heure du serveur).
+            || (changed.hasOnly([d.lm])
+                && exists(/databases/$(database)/documents/matches/$(d.lm))
+                && request.time < get(/databases/$(database)/documents/matches/$(d.lm)).data.kt)
+          );
+      }
+    }
+  }
+}
